@@ -960,6 +960,7 @@
     "Automattic\\WooCommerce\\StoreApi\\Utilities\\QuantityLimits",
     "Automattic\\WooCommerce\\StoreApi\\Utilities\\RateLimits",
     "Automattic\\WooCommerce\\StoreApi\\Utilities\\SanitizationUtils",
+    "Automattic\\WooCommerce\\StoreApi\\Utilities\\SessionConcurrencyGuard",
     "Automattic\\WooCommerce\\StoreApi\\Utilities\\UcpUtils",
     "Automattic\\WooCommerce\\StoreApi\\Utilities\\UnexpectedErrorResponse",
     "Automattic\\WooCommerce\\StoreApi\\Utilities\\ValidationUtils",
