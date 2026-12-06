@@ -32,8 +32,8 @@
     },
     "wp-cli": {
         "packages": {
-            "php-stubs/wp-cli-stubs": "v2.12.0.1"
+            "php-stubs/wp-cli-stubs": "v3.0.0"
         },
-        "generated_at": "2026-11-29T06:55:18+00:00"
+        "generated_at": "2026-12-06T06:59:29+00:00"
     }
 }
